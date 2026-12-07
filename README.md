@@ -18,3 +18,4 @@ Repository built to store and manage CAD files for the ArtSmart Rube Goldberg pr
 5. Plane Ride -> plane-ride
 6. Ball Return -> ball-return
 7. Race Car Track -> race-car-track
+8. Lunar Module -> lunar-module
