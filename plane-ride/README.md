@@ -34,7 +34,8 @@ The airplane is one step of the Rube Goldberg machine. A ball arrives in the bal
 Airplane/
 ├── README.md
 ├── CAD/
-│   └── Plane_STEP.zip              Full airplane assembly as a STEP file (unzip; opens in SolidWorks, Fusion, etc.)
+│   ├── Plane_STEP.zip              Full airplane assembly as a STEP file (unzip; opens in SolidWorks, Fusion, etc.)
+│   └── PARTS.zip                   Each part and sub-assembly as its own STEP file
 └── Electronics/
     └── Plane_Controller_RevC.zip   Complete KiCad project for the controller PCB
 ```
@@ -49,7 +50,7 @@ Airplane/
 - `README.md`: detailed notes on the controller board
 - Custom libraries, 3D models, and other supporting files
 
-The CAD was made with direct modeling (no feature history), so the STEP file (zipped because of GitHub's file size limit) contains the full geometry. Parts for 3D printing can be exported as STL directly from the STEP file.
+The CAD was made with direct modeling (no feature history), so the STEP file (zipped because of GitHub's file size limit) contains the full geometry. Individual parts in `CAD/PARTS.zip` can be edited separately or exported as STL for 3D printing.
 
 ## Design Notes
 
